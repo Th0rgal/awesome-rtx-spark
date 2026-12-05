@@ -89,6 +89,7 @@ Linux kernels and GPU drivers only; CUDA compute kernels belong under Inference.
 - [TensorRT-RTX](https://github.com/NVIDIA/TensorRT-RTX) - **WoA / GB10** Inference library whose release notes add Windows on Arm for RTX Spark and Linux SBSA for DGX Spark.
 - [DGX Spark playbooks](https://github.com/NVIDIA/dgx-spark-playbooks) - **GB10** Official playbooks for vLLM, SGLang, TensorRT-LLM, NVFP4 and speculative decoding.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - **WoA / WSL2 / GB10** Ships Linux and Windows ARM64 CUDA builds with native FP4 paths for sm_121.
+- [plamo-trans](https://github.com/ikegam/plamo-trans) - **N1X Linux** One-shot Rust CLI that runs PLaMo 3 Translate on a statically linked CUDA build of llama.cpp, measured at about 1.2 s per sentence with the 8B model.
 - [vLLM](https://github.com/vllm-project/vllm) - **WSL2 / GB10** Serving engine with aarch64 wheels covering sm_121, plus open GB10 issues on NVFP4, FP8 KV cache and speculative decoding.
 - [SGLang](https://github.com/sgl-project/sglang) - **GB10** Serving engine with aarch64 wheels; check its open multi-GPU correctness issues before trusting results.
 - [spark-vllm-docker](https://github.com/eugr/spark-vllm-docker) - **GB10** eugr's tested vLLM images and recipes for one to eight Sparks, mostly NVFP4 with speculative decoding.
