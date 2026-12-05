@@ -59,6 +59,8 @@ Native N1X laptops:
 - [linux-omarchy-aarch64](https://github.com/omacom/omarchy-pkgs/blob/master/pkgbuilds/linux-omarchy-aarch64/README.md) - **N1X Linux** Kernel package notes explaining every N1X patch, with dated hardware validation logs.
 - [Upgrading to 7.3](https://github.com/omacom/omarchy-pkgs/blob/master/pkgbuilds/linux-omarchy-aarch64/UPGRADING-7.3.md) - **N1X Linux** Per-patch upstream status, open problems and a verification checklist for the next kernel rebase.
 - [Omarchy on ARM](https://github.com/omacom/omarchy/discussions/15702) - **N1X Linux** Hub for the aarch64 ISO and edge channel, open for per-laptop reports.
+- [surface-ultra-camera](https://github.com/ikegam/surface-ultra-camera) - **N1X Linux** Reverse-engineered DKMS drivers that bring up the Surface Laptop Ultra front camera (up to 1080p30) and IR camera as ordinary webcams, using CCU firmware copied from the machine's own Windows install *(experimental)*.
+- [surface-ultra-misc](https://github.com/ikegam/surface-ultra-misc) - **N1X Linux** Surface Laptop Ultra fixes tested on Omarchy's 7.3 kernel, led by loading Windows' DSP firmware and speaker tuning into the two RT1320 amps from the machine's own Windows install, plus the ambient light sensor, SSAM sensors, thermal control, auto brightness and suspend *(experimental)*.
 - [MT8901 UCM profiles](https://github.com/alsa-project/alsa-ucm-conf/pull/862) - **N1X Linux** NVIDIA's pending ALSA profiles for the SoundWire audio found in RTX Spark laptops *(unmerged)*.
 - [NemoClaw platform matrix](https://github.com/NVIDIA/NemoClaw/blob/main/ci/platform-matrix.json) - **N1X Linux / WSL2 / GB10** NVIDIA CI matrix that records which platforms are tested, caveated or deferred.
 
